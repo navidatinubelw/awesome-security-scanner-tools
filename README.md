@@ -77,6 +77,12 @@
 
 `漏洞扫描器` `资产测绘` `渗透测试` `破甲` `红队` `网络安全` `红蓝对抗` `护网` `漏洞挖掘` `内网渗透` `提权` `Web 安全` `开源安全工具` `靶场`
 
+## 相关导航
+
+- [awesome-ai-jailbreak-collection](https://github.com/navidatinubelw/awesome-ai-jailbreak-collection) — AI 越狱与破甲资料合集
+- [awesome-security-scanner-tools](https://github.com/navidatinubelw/awesome-security-scanner-tools) — 开源安全扫描器导航
+- [个人主页](https://github.com/navidatinubelw) · [导航站](https://navidatinubelw.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
